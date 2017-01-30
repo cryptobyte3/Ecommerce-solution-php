@@ -3,3 +3,5 @@
 phpunit.phar
 cache
 nbproject
+config.bat
+node_modules
